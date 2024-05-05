@@ -1,3 +1,5 @@
+Odrive GUI.exe  https://github.com/odriverobotics/ODrive/releases/tag/gui-0.0.1-beta3
+
 Để chạy được ipython trong odrivetool.bat phải edit lại file odrive.bat 
 @echo off
 python -m IPython  "%~dp0\odrivetool" -- %*
