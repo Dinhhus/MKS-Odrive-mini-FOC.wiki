@@ -4,23 +4,41 @@
 以下为《创客基地oDrive第二课 X2212电机配置》所用到的全部指令，为方便配置时使用，特单独列出。
 
 1.1 恢复默认参数
+
 odrv0.erase_configuration()
+
 1.2 主板参数配置
+
 odrv0.config.brake_resistance = 2.0
+
 odrv0.config.dc_bus_undervoltage_trip_level = 8.0
+
 odrv0.config.dc_bus_overvoltage_trip_level = 56.0
+
 odrv0.config.dc_max_positive_current = 20.0
+
 odrv0.config.dc_max_negative_current = -3.0
+
 odrv0.config.max_regen_current = 0
+
 odrv0.save_configuration()
+
 1.3 电机参数配置
+
 odrv0.axis0.motor.config.pole_pairs = 7
+
 odrv0.axis0.motor.config.calibration_current = 5
+
 odrv0.axis0.motor.config.resistance_calib_max_voltage = 2
+
 odrv0.axis0.motor.config.motor_type = MOTOR_TYPE_HIGH_CURRENT
+
 odrv0.axis0.motor.config.current_lim = 15
+
 odrv0.axis0.motor.config.requested_current_range = 20
+
 odrv0.save_configuration()
+
 1.4 编码器参数配置
 odrv0.axis0.encoder.config.mode = ENCODER_MODE_INCREMENTAL
 odrv0.axis0.encoder.config.cpr = 16384
