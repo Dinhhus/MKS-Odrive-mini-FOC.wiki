@@ -49,3 +49,18 @@ Jack Encoder của Odrive Mini:
              5 Đỏ 5V 
 
 ----------------------------------- 
+
+Dây GPIO của Odrive Mini
+
+              1 Đen GPIO_1
+
+              2 vàng GPIO_2  
+       
+              3 Lục GPIO_3
+              
+              4 Tím GPIO4
+              
+              5 Trắng 5V
+
+              6 Đỏ GND 
+
