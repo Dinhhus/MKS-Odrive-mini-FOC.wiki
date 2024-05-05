@@ -1,6 +1,11 @@
 Odrive GUI.exe  https://github.com/odriverobotics/ODrive/releases/tag/gui-0.0.1-beta3
 
                 https://blog.csdn.net/gjy_skyblue/article/details/113858731
+
+Chạy OdriveGUI dính lỗi: 1. pip install install flask-socketio==5.2.0 flask_cors python-engineio python-socketio
+
+                           Trước khi chạy lệnh 1 cài: pip install flask==2.2  và
+                                                        pip install werkzeug==2.2.2
 ------------------------------------------
 
 Để chạy được ipython trong odrivetool.bat phải edit lại file odrive.bat 
