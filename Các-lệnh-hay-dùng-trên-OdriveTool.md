@@ -3,4 +3,7 @@
 * odrv0.save_configuration()
 * odrv0.reboot()
 * dump_errors(odrv0)
+* odrv0.axis0.motor.config.pre_calibrated = True
+* odrv0.axis0.requested_state = AXIS_STATE_FULL_CALIBRATION_SEQUENCE
+
 
