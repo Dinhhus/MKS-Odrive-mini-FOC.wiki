@@ -3,26 +3,49 @@
 python -m IPython  "%~dp0\odrivetool" -- %*
 -----------------------------------------
 Lệnh để biết error code:
+
 dump_errors(odrv0)
 -------------
+
 Lệnh để chạy 1 vòng :
+
 odrv0.axis0.controller.input_pos = 1
 
 ----------------------------------------
 Motor của IAI trong trượt 30cm là 4 polepaired
-encoder incremental: 800 cpr ABZ
-dây encoder: trắng 0V
+
+Encoder: incremental; 800 cpr ABZ
+
+Dây encoder: trắng 0V
+
              trắng đỏ sọc  VPS  (chập với OV - dây trắng)
+
              đen 5V
+
              Cam EnA
+
              Nâu EnB
+
              Lục EnZ
+
              Lơ  EnA đảo
+
              Đỏ  EnZ đảo
+
              Vàng EnB đảo (không chắc do bị tuột label)
+
+----------------------------------
+
 Jack Encoder của Odrive Mini:
+
              1 Tím OV
+
              2 Vàng A
+
              3 Đen B
+
              4 Lục Z
-             5 Đỏ 5V  
+
+             5 Đỏ 5V 
+
+----------------------------------- 
