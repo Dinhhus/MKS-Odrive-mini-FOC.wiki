@@ -5,5 +5,6 @@
 * dump_errors(odrv0)
 * odrv0.axis0.motor.config.pre_calibrated = True
 * odrv0.axis0.requested_state = AXIS_STATE_FULL_CALIBRATION_SEQUENCE
+* odrv0.axis0.config.turns_per_step = 1/624
 
 
