@@ -31,7 +31,7 @@ odrv0.axis0.motor.config.calibration_current = 5
 
 odrv0.axis0.motor.config.resistance_calib_max_voltage = 2
 
-odrv0.axis0.motor.config.motor_type = MOTOR_TYPE_HIGH_CURRENT
+odrv0.axis0.motor.config.motor_type = MOTOR_TYPE_HIGH_CURRENT  // Cái này nếu dùng motor trắng thì chuyển thành Gimbal.
 
 odrv0.axis0.motor.config.current_lim = 15
 
