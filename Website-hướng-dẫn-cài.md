@@ -73,6 +73,8 @@ odrv0.axis0.controller.config.vel_integrator_gain = 0.2
 
 odrv0.axis0.controller.config.input_mode = INPUT_MODE_TRAP_TRAJ
 
+Nếu dùng STEP/DIR  odrv0.axis0.controller.config.input_mode = INPUT_MODE_PASSTHROUGH
+
 odrv0.axis0.trap_traj.config.vel_limit = 30
 
 odrv0.axis0.trap_traj.config.accel_limit = 5
